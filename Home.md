@@ -50,13 +50,13 @@
 
 ## Для роли `GUEST`
 
-- авторизация через Firebase Google Sign-In;
-- регистрация через Firebase Google Sign-In;
+- регистрация;
 - просмотр главной страницы;
 - просмотр каталога книг.
 
 ## Для роли `USER`
 
+- авторизация;
 - просмотр главной страницы;
 - просмотр каталога книг;
 - поиск по каталогу;
@@ -73,6 +73,7 @@
 
 ## Для роли `ADMIN`
 
+- авторизация;
 - просмотр главной страницы;
 - просмотр каталога книг;
 - поиск по каталогу;
@@ -126,15 +127,15 @@
 
 ## Для роли `GUEST`
 
-<p><img width="755" height="719" alt="image" src="https://github.com/user-attachments/assets/7602c91e-3c5a-4c98-bb34-d54be8416538" /></p>
+<img width="1195" height="665" alt="image" src="https://github.com/user-attachments/assets/7923c55a-7901-4f88-a771-c971fdbcf98b" />
 
 ## Для роли `USER`
 
-<p><img width="755" height="825" alt="image" src="https://github.com/user-attachments/assets/b2722455-9295-4060-bf12-bc724e581c9e" /></p>
+<img width="675" height="863" alt="image" src="https://github.com/user-attachments/assets/524c9de1-c610-4e7f-8d90-0adccf346229" />
 
 ## Для роли `ADMIN`
 
-<p><img width="755" height="1050" alt="image" src="https://github.com/user-attachments/assets/351e0621-a96f-4284-beab-da254d9d6090" /></p>
+<img width="793" height="1116" alt="дви админ drawio" src="https://github.com/user-attachments/assets/d89d4d06-b6fc-4794-947c-4010a02b2d89" />
 
 # Спецификация ПО
 
